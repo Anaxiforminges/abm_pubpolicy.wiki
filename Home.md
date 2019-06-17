@@ -1,0 +1,2 @@
+What is the real purpose of policies to support entrepreneurship? In a context of evolutionary economics, what type of action could be suggested to support new entrepreneurs in order to push them out of “dying gap” of the first three years of existence? Based on theories of complex systems, this chapter proposes a process of building up a framework to help to address the action of state towards a better management of public scarce resources, taking into account the relation between the entrepreneur and the context in a complex environment.
+
